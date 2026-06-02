@@ -85,7 +85,7 @@ Systém musí zabránit vytvoření/ schválení rezervace, pokud je položka v 
 Správce skladu musí umět žádost schválit nebo zamítnout a přidat komentář.
 
 **FR-24 Zrušení žádosti uživatelem**  
-Uživatel musí umět zrušit žádost/rezevaci před výdejem (pokud ještě nebyla vydána jako půjčka).
+Uživatel musí umět zrušit žádost/rezervaci před výdejem (pokud ještě nebyla vydána jako půjčka).
 
 **FR-25 Notifikace v aplikaci**  
 Systém musí uživateli zobrazit notifikaci o změně stavu žádosti (minimálně v rámci webu).
@@ -143,7 +143,7 @@ Systém musí zaznamenat kdo a kdy: schválil/zamítl žádost, vydal/prevzal po
 
 ---
 
-### H) Konfigurace pravidel
+### G) Konfigurace pravidel
 **FR-60 Konfigurace pravidel půjčování**  
 Administrátor musí umět nastavit: max. délku půjčky, max. počet aktivních půjček, kdo schvaluje, a pravidla omezení při incidentech.
 
@@ -152,7 +152,7 @@ Administrátor musí umět nastavit prahy (např. počet incidentů, součet „
 
 ---
 
-### G) „Škodní“ záznamy / reputace uživatele
+### H) „Škodní“ záznamy / reputace uživatele
 **FR-70 Evidence incidentu (škody) při vrácení**  
 Při vrácení musí správce skladu umět označit incident (např. poškozeno/chybí příslušenství/nevhodné zacházení).
 
