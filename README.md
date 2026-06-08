@@ -6,4 +6,4 @@ ISŠT je webový informační systém určený pro školy, který centralizuje s
 
 ## Dokumentace
 - [Katalog požadavků (REQUIREMENTS.md)](REQUIREMENTS.md)
-- Diagramy (budou doplněny do 10. 6. 2026)
+- [Diagramy (DIAGRAMS.md)](DIAGRAMS.md)

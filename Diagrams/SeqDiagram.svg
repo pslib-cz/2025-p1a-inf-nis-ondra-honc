@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 650" width="100%" height="100%" style="background-color: #f8f9fa;">
+  <defs>
+    <style>
+      .title { font-family: Arial, sans-serif; font-size: 16px; font-weight: bold; }
+      .actor-box { fill: #dae8fc; stroke: #6c8ebf; stroke-width: 2; }
+      .lifeline { stroke: #333333; stroke-width: 1.5; stroke-dasharray: 6,4; }
+      .execution-bar { fill: #ffffff; stroke: #333333; stroke-width: 1.5; }
+      .msg-line { stroke: #000000; stroke-width: 1.5; }
+      .return-line { stroke: #666666; stroke-width: 1.5; stroke-dasharray: 4,4; }
+      .msg-text { font-family: 'Consolas', monospace; font-size: 11px; fill: #000; }
+      .fragment-box { fill: none; stroke: #b85450; stroke-width: 2; }
+      .fragment-text { font-family: Arial, sans-serif; font-size: 12px; font-weight: bold; fill: #b85450; }
+      .cond-text { font-family: Arial, sans-serif; font-size: 11px; fill: #555; font-style: italic; }
+    </style>
+    <marker id="solid-arrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#000" />
+    </marker>
+    <marker id="open-arrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10" fill="none" stroke="#666" stroke-width="1.5" />
+    </marker>
+  </defs>
+
+  <text x="30" y="35" class="title">Sekvenční diagram: Vytvoření rezervace pomůcky (Scénář s validací)</text>
+
+  <g transform="translate(120, 70)">
+    <rect x="-50" y="0" width="100" height="40" rx="5" class="actor-box" />
+    <text x="0" y="25" font-family="Arial" font-size="12" font-weight="bold" text-anchor="middle">u: Uživatel</text>
+    <line x1="0" y1="40" x2="0" y2="540" class="lifeline" />
+  </g>
+
+  <g transform="translate(360, 70)">
+    <rect x="-60" y="0" width="120" height="40" rx="5" class="actor-box" />
+    <text x="0" y="25" font-family="Arial" font-size="12" font-weight="bold" text-anchor="middle">: RezervaceUI</text>
+    <line x1="0" y1="40" x2="0" y2="540" class="lifeline" />
+  </g>
+
+  <g transform="translate(620, 70)">
+    <rect x="-70" y="0" width="140" height="40" rx="5" class="actor-box" />
+    <text x="0" y="25" font-family="Arial" font-size="12" font-weight="bold" text-anchor="middle">sys: RezervaceSystem</text>
+    <line x1="0" y1="40" x2="0" y2="540" class="lifeline" />
+  </g>
+
+  <g transform="translate(840, 70)">
+    <rect x="-50" y="0" width="100" height="40" rx="5" class="actor-box" />
+    <text x="0" y="25" font-family="Arial" font-size="12" font-weight="bold" text-anchor="middle">db: Databáze</text>
+    <line x1="0" y1="40" x2="0" y2="540" class="lifeline" />
+  </g>
+
+  <rect x="115" y="130" width="10" height="390" class="execution-bar" />
+  <rect x="355" y="130" width="10" height="390" class="execution-bar" />
+  <rect x="615" y="150" width="10" height="330" class="execution-bar" />
+  <rect x="835" y="170" width="10" height="190" class="execution-bar" />
+
+  <line x1="125" y1="140" x2="355" y2="140" class="msg-line" marker-end="url(#solid-arrow)" />
+  <text x="140" y="135" class="msg-text">vytvoritRezervaci(idPolozky, od, do)</text>
+
+  <line x1="365" y1="160" x2="615" y2="160" class="msg-line" marker-end="url(#solid-arrow)" />
+  <text x="380" y="155" class="msg-text">overDostupnost(idPolozky, od, do)</text>
+
+  <line x1="625" y1="185" x2="835" y2="185" class="msg-line" marker-end="url(#solid-arrow)" />
+  <text x="640" y="180" class="msg-text">SELECT FROM Rezervace WHERE ...</text>
+
+  <line x1="835" y1="220" x2="625" y2="220" class="return-line" marker-end="url(#open-arrow)" />
+  <text x="680" y="215" class="msg-text">vysledek (volno / obsazeno)</text>
+
+  <rect x="50" y="250" width="810" height="250" class="fragment-box" />
+  <path d="M 50 250 L 110 250 L 120 265 L 50 265 Z" fill="#eee" stroke="#b85450" stroke-width="2" />
+  <text x="55" y="262" class="fragment-text">alt</text>
+
+  <text x="60" y="285" class="cond-text">[technika je volná]</text>
+  
+  <line x1="625" y1="300" x2="835" y2="300" class="msg-line" marker-end="url(#solid-arrow)" />
+  <text x="640" y="295" class="msg-text">INSERT INTO Rezervace (stav=CekáNaSchválení)</text>
+  
+  <line x1="625" y1="340" x2="365" y2="340" class="return-line" marker-end="url(#open-arrow)" />
+  <text x="420" y="335" class="msg-text">potvrzeniUlozeni()</text>
+
+  <line x1="365" y1="360" x2="125" y2="360" class="return-line" marker-end="url(#open-arrow)" />
+  <text x="170" y="355" class="msg-text">zobrazZpravu("Rezervace odeslána ke schválení")</text>
+
+  <line x1="50" y1="390" x2="860" y2="390" stroke="#b85450" stroke-width="1.5" stroke-dasharray="4,4" />
+
+  <text x="60" y="415" class="cond-text">[else / technika blokována]</text>
+
+  <line x1="625" y1="440" x2="365" y2="440" class="return-line" marker-end="url(#open-arrow)" />
+  <text x="410" y="435" class="msg-text">chybaTerminu("Zvolený čas je již obsazen")</text>
+
+  <line x1="365" y1="470" x2="125" y2="470" class="return-line" marker-end="url(#open-arrow)" />
+  <text x="160" y="465" class="msg-text">zobrazZpravu("Chyba: Vyberte jiné datum")</text>
+</svg>

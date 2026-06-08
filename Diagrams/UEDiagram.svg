@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 650" width="100%" height="100%" style="background-color: #f8f9fa;">
+  <defs>
+    <style>
+      .actor-text { font-family: 'Helvetica Neue', Arial, sans-serif; font-size: 14px; font-weight: bold; fill: #212529; text-anchor: middle; }
+      .system-title { font-family: 'Helvetica Neue', Arial, sans-serif; font-size: 16px; font-weight: bold; fill: #495057; }
+      .uc-box { fill: #ffffff; stroke: #0d6efd; stroke-width: 2; }
+      .uc-text { font-family: 'Helvetica Neue', Arial, sans-serif; font-size: 13px; fill: #212529; text-anchor: middle; }
+      .stereotype { font-size: 11px; fill: #6c757d; font-style: italic; }
+      .line { stroke: #495057; stroke-width: 1.5; fill: none; }
+      .dashed-line { stroke: #0d6efd; stroke-width: 1.5; stroke-dasharray: 5,5; fill: none; }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#0d6efd" />
+    </marker>
+  </defs>
+
+  <rect x="220" y="40" width="460" height="570" rx="10" fill="#ffffff" stroke="#6c757d" stroke-width="2" />
+  <text x="240" y="65" class="system-title">Systém ISŠT (Informační Systém Školní Techniky)</text>
+
+  <g transform="translate(80, 180)">
+    <circle cx="0" cy="-20" r="15" fill="#fff" stroke="#212529" stroke-width="2"/>
+    <line x1="0" y1="-5" x2="0" y2="30" stroke="#212529" stroke-width="2"/>
+    <line x1="-25" y1="10" x2="25" y2="10" stroke="#212529" stroke-width="2"/>
+    <line x1="0" y1="30" x2="-15" y2="60" stroke="#212529" stroke-width="2"/>
+    <line x1="0" y1="30" x2="15" y2="60" stroke="#212529" stroke-width="2"/>
+    <text x="0" y="80" class="actor-text">Student</text>
+  </g>
+
+  <g transform="translate(80, 420)">
+    <circle cx="0" cy="-20" r="15" fill="#fff" stroke="#212529" stroke-width="2"/>
+    <line x1="0" y1="-5" x2="0" y2="30" stroke="#212529" stroke-width="2"/>
+    <line x1="-25" y1="10" x2="25" y2="10" stroke="#212529" stroke-width="2"/>
+    <line x1="0" y1="30" x2="-15" y2="60" stroke="#212529" stroke-width="2"/>
+    <line x1="0" y1="30" x2="15" y2="60" stroke="#212529" stroke-width="2"/>
+    <text x="0" y="80" class="actor-text">Učitel</text>
+  </g>
+
+  <g transform="translate(810, 300)">
+    <circle cx="0" cy="-20" r="15" fill="#fff" stroke="#212529" stroke-width="2"/>
+    <line x1="0" y1="-5" x2="0" y2="30" stroke="#212529" stroke-width="2"/>
+    <line x1="-25" y1="10" x2="25" y2="10" stroke="#212529" stroke-width="2"/>
+    <line x1="0" y1="30" x2="-15" y2="60" stroke="#212529" stroke-width="2"/>
+    <line x1="0" y1="30" x2="15" y2="60" stroke="#212529" stroke-width="2"/>
+    <text x="0" y="80" class="actor-text">Správce skladu</text>
+  </g>
+
+  <g transform="translate(450, 110)">
+    <ellipse cx="0" cy="0" rx="110" ry="25" class="uc-box" />
+    <text cx="0" cy="0" class="uc-text">
+      <tspan x="0" dy="5">Přihlášení přes M365</tspan>
+    </text>
+  </g>
+
+  <g transform="translate(370, 210)">
+    <ellipse cx="0" cy="0" rx="110" ry="25" class="uc-box" />
+    <text class="uc-text"><tspan x="0" dy="5">Vytvoření rezervace</tspan></text>
+  </g>
+
+  <g transform="translate(370, 310)">
+    <ellipse cx="0" cy="0" rx="110" ry="25" class="uc-box" />
+    <text class="uc-text"><tspan x="0" dy="5">Zobrazení přehledu výpůjček</tspan></text>
+  </g>
+
+  <g transform="translate(530, 390)">
+    <ellipse cx="0" cy="0" rx="110" ry="25" class="uc-box" />
+    <text class="uc-text"><tspan x="0" dy="5">Schvalování rezervací</tspan></text>
+  </g>
+
+  <g transform="translate(530, 470)">
+    <ellipse cx="0" cy="0" rx="110" ry="25" class="uc-box" />
+    <text class="uc-text"><tspan x="0" dy="5">Evidence a správa techniky</tspan></text>
+  </g>
+
+  <g transform="translate(530, 550)">
+    <ellipse cx="0" cy="0" rx="110" ry="25" class="uc-box" />
+    <text class="uc-text"><tspan x="0" dy="5">Evidence výdeje a vrácení</tspan></text>
+  </g>
+
+  <line x1="120" y1="190" x2="265" y2="205" class="line" />
+  <line x1="120" y1="200" x2="265" y2="305" class="line" />
+
+  <line x1="120" y1="430" x2="265" y2="215" class="line" />
+  <line x1="120" y1="440" x2="265" y2="315" class="line" />
+
+  <line x1="770" y1="310" x2="635" y2="385" class="line" />
+  <line x1="770" y1="320" x2="635" y2="465" class="line" />
+  <line x1="770" y1="330" x2="635" y2="545" class="line" />
+
+  <path d="M 370 185 L 420 133" class="dashed-line" marker-end="url(#arrow)" />
+  <text x="415" y="170" class="uc-text stereotype">&lt;&lt;include&gt;&lt;</text>
+
+  <path d="M 495 370 L 460 135" class="dashed-line" marker-end="url(#arrow)" />
+  <text x="495" y="260" class="uc-text stereotype" transform="rotate(-80 495 260)">&lt;&lt;include&gt;&lt;</text>
+</svg>
